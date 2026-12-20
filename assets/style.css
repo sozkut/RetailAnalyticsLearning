@@ -1,0 +1,31 @@
+body{
+    background-color: #E8ECE8;
+    font-family: "Segoe UI";
+}
+
+.dashboard-header{
+    color:#2F3E36;
+    text-align: center;
+}
+.kpi-row{
+    display: flex;
+    gap: 15px;
+}
+
+.kpi-card{
+    flex: 1;
+    background-color: #2F3E36;
+    color: #E8ECE8;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+}
+
+.kpi-title {
+    text-decoration: underline;
+}
+
+.kpi-value {
+    font-size: 42px;
+    font-weight: bold;
+}
